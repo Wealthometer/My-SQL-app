@@ -1,0 +1,13 @@
+server:
+  port: 8585
+Spring:
+  application:
+    name: mysqlapp
+  datasource:
+    url: jdbc:mysql://localhost:3306/schooldb
+    username: root
+    password: ""
+  jpa:
+   show-sql: true
+   hibernate:
+       ddl-auto: update
